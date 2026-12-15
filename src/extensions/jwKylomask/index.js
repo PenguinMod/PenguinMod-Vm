@@ -144,8 +144,10 @@ class Extension {
             switch (variable.type) {
                 case "":
                     things.push(_ => { variable.value = Math.floor(Math.random() ** 2 * 10000); });
+                    break;
                 case "list":
                     things.push(_ => { variable.value[Math.floor(Math.random() * variable.value.length)] = Math.floor(Math.random() ** 2 * 10000); });
+                    break;
             }
         }
 
