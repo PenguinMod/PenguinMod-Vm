@@ -141,7 +141,12 @@ class Extension {
 
         // target variables
         for (let variable of Object.values(target.variables)) {
-            things.push(_ => { variable.value = Math.floor(Math.random() ** 2 * 10000); });
+            switch (variable.type) {
+                case "":
+                    things.push(_ => { variable.value = Math.floor(Math.random() ** 2 * 10000); });
+                case "list":
+                    things.push(_ => { variable.value[Math.floor(Math.random() * variable.value.length)] = Math.floor(Math.random() ** 2 * 10000); });
+            }
         }
 
         things[Math.floor(Math.random() * things.length)]();
