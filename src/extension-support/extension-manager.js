@@ -173,6 +173,8 @@ const defaultBuiltinExtensions = {
     jwPointer: () => require("../extensions/jwPointer"),
     // integers
     jwInt: () => require("../extensions/jwInt"),
+    // hmm... must be a pibby glitch
+    jwKylomask: () => require("../extensions/jwKylomask"),
 
     // jw: They'll think its made by jwklong >:)
     // (but it's not (yet (maybe (probably not (but its made by ianyourgod)))))
