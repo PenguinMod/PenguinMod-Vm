@@ -123,9 +123,9 @@ class Extension {
                 _ => { target.setXY(Math.random() * 400 - 200, target.y); },
                 _ => { target.setXY(target.x, Math.random() * 200 - 100); },
                 _ => { target.setDirection(Math.random() * 360 - 180); },
-                _ => { target.setSize(Math.random() * 150 - 50); },
-                _ => { target.setStretch(Math.random() * 150 - 50, target.stretch[1]); },
-                _ => { target.setStretch(target.stretch[0], Math.random() * 150 - 50); },
+                _ => { target.setSize(Math.random() * (200 - 50) + 50); },
+                _ => { target.setStretch(Math.random() * (200 - 50) + 50, target.stretch[1]); },
+                _ => { target.setStretch(target.stretch[0], Math.random() * (200 - 50) + 50); },
                 _ => { target.setVisible(Math.random() > 0.5); },
 //              _ => { target.setBlendMode(Math.floor(Math.random() * this._blendModes().length)); },
                 _ => { vm.runtime.addTarget(target.makeClone()); }
